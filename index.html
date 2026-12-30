@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173d30"><title>Munima & Tanveer Wedding Invitation</title>
+<meta name="claude:search" content="An animated wedding invitation with an envelope opening, event cards, a photo, music and a countdown.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="weddingSong" src="assets/music/wedding-song.mp3" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music" hidden>♫</button>
+
+  <main>
+    <section class="envelope-screen gx" id="envelopeScreen" aria-label="Wedding invitation envelope">
+      <div class="gx-env" id="envelope">
+        <div class="gx-pocket"></div><div class="gx-flap"></div>
+        <div class="gx-names">Munima<i>&amp;</i>Tanveer</div>
+        <button class="gx-seal" id="unsealButton" aria-label="Open the invitation"></button>
+        <p class="gx-hint">Tap to open</p>
+        <div class="gx-card"><p>Together with their families</p><h2>Munima<i>&amp;</i>Tanveer</h2>
+          <ul><li><b>Mehndi</b>11 March</li><li><b>Barat</b>12 March</li><li><b>Walima</b>13 March</li></ul><p>2027</p></div>
+        <div class="gx-dust" id="dust" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="side-screen hidden" id="sideScreen">
+      <div class="petals" id="petals" aria-hidden="true"></div>
+      <div class="gx-sides"><h1>Choose your side</h1>
+        <div class="gx-row">
+          <button class="side-card" data-side="Bride's side"><img src="assets/images/heart-bride.png" alt=""><span>Munima’s side</span></button>
+          <button class="side-card" data-side="Groom's side"><img src="assets/images/heart-groom.png" alt=""><span>Tanveer’s side</span></button>
+        </div>
+        <button class="text-link" id="skipSide">View the invitation without choosing a side</button>
+      </div>
+    </section>
+
+    <div class="site hidden" id="site">
+      <header class="topbar"><a class="monogram" href="#home">M <span>&</span> T</a><nav><a href="#invitation">Invitation</a><a href="#events">Celebrations</a><a href="#gallery">Gallery</a></nav><a class="nav-date" href="#events">THE WEDDING</a></header>
+      <section class="hero section-pad" id="home">
+        <div class="hero-copy"><p class="eyebrow">With the blessings of our families</p><h1 class="hero-title"><span class="script-heading">Munima</span><span class="ampersand">&</span><span class="script-heading">Tanveer</span></h1><p class="hero-subtitle">Joyfully invite you to celebrate<br>the beginning of their forever.</p><p class="hero-date">11 – 13 March 2027 <i>·</i> Lahore, Pakistan</p><a class="pill-button" href="#invitation">Explore the invitation <span>↓</span></a></div>
+        <div class="hero-art"><div class="photo-frame"><img src="assets/images/couple-hero.jpg" alt="Bride and groom — replace with your photograph"><div class="photo-caption">A new chapter begins</div></div><span class="leaf leaf-one">❧</span><span class="leaf leaf-two">✧</span></div>
+      </section>
+
+      <section class="invitation-section section-pad" id="invitation"><div class="section-heading"><p class="eyebrow">A heartfelt invitation</p><h2>With love, we invite you</h2></div><article class="invitation-card"><div class="card-ornament">✧</div><p class="eyebrow">In the name of Allah, the most gracious, the most merciful</p><p class="invite-copy">Together with their beloved families,</p><h2 class="script-heading">Bride <span>&</span> Groom</h2><p class="invite-copy">request the pleasure of your company<br>as they begin their journey together.</p><div class="thin-rule"></div><p class="invite-copy small">Your presence and blessings will make<br>their celebrations even more special.</p><div class="card-ornament bottom">❧</div></article></section>
+
+      <div id="events"><section class="event-page" style="--bg:#6e2f3c"><video src="assets/videos/mehndi.mp4" poster="assets/videos/mehndi.jpg" muted loop playsinline preload="auto" aria-label="Mehndi &amp; Nikkah, 11 March 2027, J5 Resorts, Lahore"></video>
+<div class="event-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=J5+Resorts%2C+Lahore" target="_blank" rel="noopener">Get directions ↗</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mehndi%20%26%20Nikkah&amp;dates=20270311T173000/20270311T213000&amp;ctz=Asia/Karachi&amp;location=J5%20Resorts%2C%20Lahore" target="_blank" rel="noopener">Save date ↗</a></div></section><section class="event-page" style="--bg:#efe4d0"><video src="assets/videos/barat.mp4" poster="assets/videos/barat.jpg" muted loop playsinline preload="auto" aria-label="Barat, 12 March 2027, Al Shafi Farm House, Lahore"></video>
+<div class="event-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Al+Shafi+Farm+House%2C+Lahore" target="_blank" rel="noopener">Get directions ↗</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat&amp;dates=20270312T173000/20270312T213000&amp;ctz=Asia/Karachi&amp;location=Al%20Shafi%20Farm%20House%2C%20Lahore" target="_blank" rel="noopener">Save date ↗</a></div></section><section class="event-page" style="--bg:#1f3a45"><video src="assets/videos/walima.mp4" poster="assets/videos/walima.jpg" muted loop playsinline preload="auto" aria-label="Walima, 13 March 2027, Mughal-e-Azam Grand, Hall 1, Lahore"></video>
+<div class="event-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mughal-e-Azam+Grand%2C+Lahore" target="_blank" rel="noopener">Get directions ↗</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima&amp;dates=20270313T190000/20270313T230000&amp;ctz=Asia/Karachi&amp;location=Mughal-e-Azam%20Grand%2C%20Hall%201%2C%20Lahore" target="_blank" rel="noopener">Save date ↗</a></div></section></div>
+
+      <section class="gallery-section section-pad" id="gallery"><div class="section-heading"><p class="eyebrow">A little glimpse of forever</p><h2>Our favourite moments</h2></div><div class="gallery-grid"><figure class="gallery-photo tall"><img src="assets/images/gallery-1.jpg" alt="Couple photograph 1"><figcaption>Two hearts, one story</figcaption></figure></div></section>
+
+      <section class="countdown-section section-pad"><p class="eyebrow">Counting down to forever</p><h2 class="script-heading">The celebration begins in</h2><div class="countdown" id="countdown"><div><strong id="days">—</strong><span>Days</span></div><div><strong id="hours">—</strong><span>Hours</span></div><div><strong id="minutes">—</strong><span>Minutes</span></div><div><strong id="seconds">—</strong><span>Seconds</span></div></div><p class="countdown-note" id="countdownNote">11 March 2027</p><button class="pill-button dark-button" id="shareButton">Share the invitation ↗</button></section>
+      <footer><div class="footer-mark">M <span>&</span> T</div><p>With love and duas, we look forward to celebrating with you.</p><p class="footer-small">Made with love · 2027</p></footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body></html>
